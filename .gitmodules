@@ -1,0 +1,21 @@
+[submodule "1.cli"]
+	path = 1.cli
+	url = ../1.cli
+[submodule "2.orm"]
+	path = 2.orm
+	url = ../2.orm
+[submodule "3.queues"]
+	path = 3.queues
+	url = ../3.queues
+[submodule "4.framework"]
+	path = 4.framework
+	url = ../4.framework
+[submodule "5.crawler"]
+	path = 5.crawler
+	url = ../5.crawler
+[submodule "6.schedulers"]
+	path = 6.schedulers
+	url = ../6.schedulers
+[submodule "7.blockchain"]
+	path = 7.blockchain
+	url = ../7.blockchain
